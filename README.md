@@ -1,5 +1,5 @@
-# hs_log_demo
+# hs_json_demo
 
 ## 介绍
 
-- 该仓库代码是 [hs_log](https://github.com/hu-submodule/hs_log) 库的测试代码
+- 该仓库代码是 [hs_json](https://github.com/hu-submodule/hs_json) 库的测试代码
